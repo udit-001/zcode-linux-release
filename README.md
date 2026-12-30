@@ -41,5 +41,5 @@ python3 scripts/zcode_release.py prepare 3.16.3 --out-dir /tmp/zcode
 ```
 
 ## 📅 Release Status
-- **⏳ Last Released On**: 2026-12-15 19:44:52 UTC
-- **🔄 Last Run**: 2026-12-29 07:31:24 UTC
+- **⏳ Last Released On**: 2026-12-30 06:58:28 UTC
+- **🔄 Last Run**: 2026-12-30 06:58:28 UTC
